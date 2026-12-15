@@ -85,3 +85,7 @@ third_party/opus-plugin-kit/    the vendored beta 3.2 Opus plugin kit (GPL-3.0, 
 ```
 
 Opus is by LizardMan. The Bronze Choir is an independent plugin by Nola Drift.
+
+## Compliance
+
+Self-audited for intellectual property, licensing and trademark issues on 14 December 2026: see [COMPLIANCE_AUDIT.md](COMPLIANCE_AUDIT.md).
